@@ -9,12 +9,16 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A RISC-V Core RV32I, which support RVV and VME
 
 ## How to test
 
-Explain how to use your project
+There is a ROM program, and support run program by UART and SPI Flash.
 
 ## External hardware
 
 List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- UART
+- SPI
+- Flash
+- PMOD
